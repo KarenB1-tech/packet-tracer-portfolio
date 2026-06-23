@@ -44,3 +44,14 @@ Successful ping tests were completed between devices on different networks, conf
 ### Author
 Karen Batres
 Cybersecurity and Information Assurance Student
+## Network Topology
+
+![Topology](01-Full-Topology.jpg)
+
+## Router Configuration
+
+![Router Configuration](02-Router-Configuration.jpg)
+
+## Successful Ping Test
+
+![Ping Test](03-Successful-Ping.jpg)
